@@ -357,7 +357,7 @@
     lodash.isfunction "^3.0.9"
     lodash.isnil "^4.0.0"
 
-"@fast-csv/parse@4.3.6", "@fast-csv/parse@^4.3.6":
+"@fast-csv/parse@4.3.6":
   version "4.3.6"
   resolved "https://registry.yarnpkg.com/@fast-csv/parse/-/parse-4.3.6.tgz#ee47d0640ca0291034c7aa94039a744cfb019264"
   integrity sha512-uRsLYksqpbDmWaSmzvJcuApSEe38+6NQZBUsuAyMZKqHxH0g1wcJgsKUvN3WC8tewaqFjBMMGrkHmC+T7k8LvA==
@@ -369,6 +369,11 @@
     lodash.isnil "^4.0.0"
     lodash.isundefined "^3.0.1"
     lodash.uniq "^4.5.0"
+
+"@fast-csv/parse@^6.0.0":
+  version "6.2.3"
+  resolved "https://registry.yarnpkg.com/@fast-csv/parse/-/parse-6.2.3.tgz#13b8caaa76ab114d610a3cc1d00c646e8a4e6e0c"
+  integrity sha512-jeBJSyoTcEL7as3ztLzc5B5YHKEGlCUnjAiup3uXIitrEwm/5H2yGg1539SIYU5HGmQXm+CMW71/uVUzGMPVEg==
 
 "@hapi/accept@5.0.2":
   version "5.0.2"
